@@ -1,0 +1,11 @@
+
+# Private email samples
+sample_emails/*.eml
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local environment
+.venv/
+venv/
